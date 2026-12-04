@@ -13,7 +13,7 @@ El dataset `plans` incluye 2 registros , el dataset `users` incluye 4000 registr
 
 Haz clic en el siguiente botón:
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1TSVH-4-cUdRE4TFzmXzt00rkidJOKF1R?usp=sharing)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1kDL_Q1GZnDF0Y16vRGF0XbKaz8SSzOh4?usp=sharing)
 
 O:
 
